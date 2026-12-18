@@ -18,7 +18,7 @@ export const digitalFinancialCoordinationContent: PageContent = {
         "A more transparent environment can give members a shared understanding of the group's activities while preserving appropriate roles and permissions. Transparency does not mean giving everyone unrestricted authority. It means making relevant information easier to access, understand and account for, so that administrators can carry out their responsibilities and members can participate with greater confidence.",
         "Community groups also differ in their objectives and structures. Some exist for a single event and conclude once the objective is achieved. Others operate for years, collecting recurring contributions or coordinating long-term commitments. Some are organised around family responsibilities, while others bring together friends, colleagues, business partners or members of a wider community. A useful system must accommodate these differences without losing the common foundation: people, roles, communication, financial records, decisions and a shared purpose.",
         "Mobile money has transformed how many Africans send and receive money. But moving money and managing money together are different challenges. A successful transaction does not, by itself, give a group organised records, shared visibility, a place to discuss decisions or a consistent way to coordinate its activities. There is an opportunity to build technology around the social and organisational structures in which financial activity already takes place.",
-        "It is within this opportunity that **Akiba**, the flagship software intellectual property of **Globe Technologies**, is being developed.",
+        "It is within this opportunity that 𝗔𝗸𝗶𝗯𝗮, the flagship software intellectual property of 𝗚𝗹𝗼𝗯𝗲 𝗧𝗲𝗰𝗵𝗻𝗼𝗹𝗼𝗴𝗶𝗲𝘀, is being developed.",
         "Akiba is a collaborative group management and financial coordination platform. It is designed to bring group administration, membership, communication and financial activity into one organised environment. Rather than treating every contribution, conversation or decision as an isolated event, Akiba is built around the group as the place where these activities connect.",
         "The idea is straightforward: people should not have to assemble their group's operating environment from unrelated applications and manually keep those tools in sync. A group should have a shared digital space where its members belong, where conversations have context, where financial records can be followed and where progress towards a common objective is easier to understand. Administrators need clear tools for coordinating responsibilities, while members need appropriate visibility into the activities they are part of.",
         "Akiba's direction is informed by the realities of groups that organise themselves around shared financial goals. It is being developed to support different group structures while maintaining a consistent foundation for membership, collaboration, communication and financial record keeping. The intention is not to replace the relationships that make collective action possible, but to give those relationships better digital infrastructure.",
@@ -33,14 +33,14 @@ export const digitalFinancialCoordinationContent: PageContent = {
       paragraphs: [
         "The future of collective financial management should not be limited to making contributions easier to send. It should also make groups easier to organise, financial activity easier to understand and shared objectives easier to pursue.",
         "African communities already have the relationships, initiative and collective ambition. The opportunity is to give those efforts better digital infrastructure.",
-        "**Akiba is Globe Technologies' contribution to that future.** We are building it with the ambition of making collective financial coordination more organised, transparent and accessible, one group at a time."
+        "𝗔𝗸𝗶𝗯𝗮 𝗶𝘀 𝗚𝗹𝗼𝗯𝗲 𝗧𝗲𝗰𝗵𝗻𝗼𝗹𝗼𝗴𝗶𝗲𝘀' 𝗰𝗼𝗻𝘁𝗿𝗶𝗯𝘂𝘁𝗶𝗼𝗻 𝘁𝗼 𝘁𝗵𝗮𝘁 𝗳𝘂𝘁𝘂𝗿𝗲. We are building it with the ambition of making collective financial coordination more organised, transparent and accessible, one group at a time."
       ],
     },
   ],
 
   cta: {
     label: "Explore Akiba",
-    href: "/ips/software/akiba",
+    href: "https://akiba-kappa.vercel.app",
     description:
       "Discover Globe Technologies' flagship software IP and learn more about the platform being built for collaborative group management and financial coordination.",
   },
