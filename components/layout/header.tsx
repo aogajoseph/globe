@@ -179,10 +179,14 @@ function MobileNavigationItems({
   items,
   pathname,
   depth = 0,
+  openItems,
+  onToggle,
 }: {
   items: readonly NavigationChild[];
   pathname: string;
   depth?: number;
+  openItems: Record<string, boolean>;
+  onToggle: (href: string) => void;
 }) {
   return (
     <>
@@ -190,29 +194,62 @@ function MobileNavigationItems({
         const isActive = isNavigationItemActive(pathname, item.href);
         const hasChildren =
           Boolean(item.children && item.children.length > 0);
+        const isOpen = Boolean(openItems[item.href]);
+        const submenuId = `mobile-submenu-${item.href.replace(/[^a-zA-Z0-9]/g, "-")}`;
 
         return (
           <div key={item.href}>
-            <Link
-              href={item.href}
-              aria-current={isActive ? "page" : undefined}
-              className={cn(
-                "block touch-manipulation px-5 py-3 text-[0.8125rem] leading-5 transition-colors",
-                depth > 0 && (depth === 1 ? "pl-9" : "pl-12"),
-                isActive
-                  ? "bg-[rgb(var(--color-primary-soft))] font-medium text-[rgb(var(--color-primary))]"
-                  : "text-[rgb(var(--color-secondary))] hover:bg-[rgb(var(--color-primary-soft))] hover:text-[rgb(var(--color-primary))]",
-              )}
-            >
-              {item.label}
-            </Link>
+            {hasChildren ? (
+              <button
+                type="button"
+                onClick={() => onToggle(item.href)}
+                aria-expanded={isOpen}
+                aria-controls={submenuId}
+                className={cn(
+                  "flex w-full touch-manipulation items-center justify-between gap-3 px-5 py-3 text-left text-[0.8125rem] leading-5 transition-colors",
+                  depth > 0 && (depth === 1 ? "pl-9" : "pl-12"),
+                  isActive || isOpen
+                    ? "bg-[rgb(var(--color-primary-soft))] font-medium text-[rgb(var(--color-primary))]"
+                    : "text-[rgb(var(--color-secondary))] hover:bg-[rgb(var(--color-primary-soft))] hover:text-[rgb(var(--color-primary))]",
+                )}
+              >
+                <span>{item.label}</span>
+                <ChevronRight
+                  aria-hidden="true"
+                  className={cn(
+                    "h-4 w-4 shrink-0 transition-transform duration-200",
+                    isOpen && "rotate-90",
+                  )}
+                  strokeWidth={1.75}
+                />
+              </button>
+            ) : (
+              <Link
+                href={item.href}
+                aria-current={isActive ? "page" : undefined}
+                className={cn(
+                  "block touch-manipulation px-5 py-3 text-[0.8125rem] leading-5 transition-colors",
+                  depth > 0 && (depth === 1 ? "pl-9" : "pl-12"),
+                  isActive
+                    ? "bg-[rgb(var(--color-primary-soft))] font-medium text-[rgb(var(--color-primary))]"
+                    : "text-[rgb(var(--color-secondary))] hover:bg-[rgb(var(--color-primary-soft))] hover:text-[rgb(var(--color-primary))]",
+                )}
+              >
+                {item.label}
+              </Link>
+            )}
 
-            {hasChildren && (
-              <div className="border-l border-[rgb(var(--color-border))] ml-5">
+            {hasChildren && isOpen && (
+              <div
+                id={submenuId}
+                className="ml-5 border-l border-[rgb(var(--color-border))]"
+              >
                 <MobileNavigationItems
                   items={item.children!}
                   pathname={pathname}
                   depth={depth + 1}
+                  openItems={openItems}
+                  onToggle={onToggle}
                 />
               </div>
             )}
@@ -412,35 +449,61 @@ function DesktopDropdown({
 function MobileAccordion({
   group,
   pathname,
+  isOpen,
+  onToggle,
+  openItems,
+  onItemToggle,
 }: {
   group: NavigationGroup;
   pathname: string;
+  isOpen: boolean;
+  onToggle: () => void;
+  openItems: Record<string, boolean>;
+  onItemToggle: (href: string) => void;
 }) {
   const isGroupActive =
     pathname === group.href ||
     group.children.some((child) =>
       isNavigationItemActive(pathname, child.href),
     );
+  const sectionId = `mobile-group-${group.label.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
 
   return (
     <section className="overflow-hidden rounded-2xl border border-[rgb(var(--color-border))] bg-[rgb(var(--color-surface))]">
-      <Link
-        href={group.href}
-        aria-current={pathname === group.href ? "page" : undefined}
+      <button
+        type="button"
+        onClick={onToggle}
+        aria-expanded={isOpen}
+        aria-controls={sectionId}
         className={cn(
-          mobileTopLevelNavClass(isGroupActive),
-          "rounded-none border-0",
+          mobileTopLevelNavClass(isGroupActive || isOpen),
+          "flex items-center justify-between gap-3 rounded-none border-0 text-left",
         )}
       >
-        {group.label}
-      </Link>
-
-      <div className="divide-y divide-[rgb(var(--color-border))] border-t border-[rgb(var(--color-border))]">
-        <MobileNavigationItems
-          items={group.children}
-          pathname={pathname}
+        <span>{group.label}</span>
+        <ChevronRight
+          aria-hidden="true"
+          className={cn(
+            "h-5 w-5 shrink-0 transition-transform duration-200",
+            isOpen && "rotate-90",
+          )}
+          strokeWidth={1.75}
         />
-      </div>
+      </button>
+
+      {isOpen && (
+        <div
+          id={sectionId}
+          className="divide-y divide-[rgb(var(--color-border))] border-t border-[rgb(var(--color-border))]"
+        >
+          <MobileNavigationItems
+            items={group.children}
+            pathname={pathname}
+            openItems={openItems}
+            onToggle={onItemToggle}
+          />
+        </div>
+      )}
     </section>
   );
 }
@@ -457,6 +520,22 @@ export function Header() {
 
   const [openGroup, setOpenGroup] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [mobileSectionsOpen, setMobileSectionsOpen] = useState<Record<string, boolean>>({});
+  const [mobileItemsOpen, setMobileItemsOpen] = useState<Record<string, boolean>>({});
+
+  const toggleMobileSection = (label: string) => {
+    setMobileSectionsOpen((current) => ({
+      ...current,
+      [label]: !current[label],
+    }));
+  };
+
+  const toggleMobileItem = (href: string) => {
+    setMobileItemsOpen((current) => ({
+      ...current,
+      [href]: !current[href],
+    }));
+  };
 
   const clearOpenTimer = () => {
     if (openMenuTimerRef.current !== null) {
@@ -744,6 +823,10 @@ export function Header() {
               key={group.label}
               group={group}
               pathname={pathname}
+              isOpen={Boolean(mobileSectionsOpen[group.label])}
+              onToggle={() => toggleMobileSection(group.label)}
+              openItems={mobileItemsOpen}
+              onItemToggle={toggleMobileItem}
             />
           ))}
 
