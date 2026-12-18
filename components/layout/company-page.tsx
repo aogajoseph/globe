@@ -260,11 +260,11 @@ function renderSection(section: PageSection) {
 
   const layout = getSectionLayout(section);
   const headingId =
-    section.id ?? section.title.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+    section.id ?? section.title?.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 
   return (
     <Section
-      key={section.title}
+      key={section.id ?? section.title ?? "untitled-section"}
       id={section.id}
       aria-labelledby={headingId}
       className={cn("py-14 md:py-20", layout === "features" && "md:py-24")}
@@ -275,7 +275,9 @@ function renderSection(section: PageSection) {
           layout === "content" && section.paragraphs && "space-y-8",
         )}
       >
-        <SectionHeader section={section} layout={layout} headingId={headingId} />
+        {section.title ? (
+          <SectionHeader section={section} layout={layout} headingId={headingId ?? "section-heading"} />
+        ) : null}
 
         {section.paragraphs ? (
           <SectionParagraphs paragraphs={section.paragraphs} />
