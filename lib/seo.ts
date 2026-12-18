@@ -794,14 +794,16 @@ const pageDefinitions = {
     pathname:
       "/ips/research/digital-financial-coordination-african-community-groups",
     title:
-      "The State of Digital Financial Coordination in African Community Groups",
+      "Akiba: Building Better Ways for African Groups to Manage Money Together",
     description:
-      "An examination of how African community groups coordinate shared finances, the limitations of existing tools, and the opportunity for better systems for collective financial management.",
+      "Discover Akiba, Globe Technologies' flagship software IP, being built to bring group management, communication and financial coordination into one organised environment.",
     keywords: [
       "Globe Research",
-      "digital financial coordination",
+      "Akiba",
+      "Globe Technologies",
       "African community groups",
-      "collective financial management",
+      "collective financial coordination",
+      "group management software",
       "financial technology",
       "group finance",
       "Africa",
@@ -815,7 +817,7 @@ const pageDefinitions = {
       { name: "Intellectual Property", pathname: "/ips" },
       { name: "Research Publications", pathname: "/ips/research" },
       {
-        name: "The State of Digital Financial Coordination in African Community Groups",
+        name: "Akiba: Building Better Ways for African Groups to Manage Money Together",
         pathname:
           "/ips/research/digital-financial-coordination-african-community-groups",
       },
