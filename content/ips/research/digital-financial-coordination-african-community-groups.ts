@@ -1,166 +1,47 @@
 import type { PageContent } from "../../../types/content";
 
 export const digitalFinancialCoordinationContent: PageContent = {
-  eyebrow: "Research Publication",
-  title:
-    "The State of Digital Financial Coordination in African Community Groups",
+  eyebrow: "Globe Technologies · Flagship Software IP",
+  title: "Akiba: Building Better Ways for African Groups to Manage Money Together",
   intro:
-    "An examination of how African community groups coordinate shared finances, the limitations of existing tools, and the opportunity to build better systems for collective financial management.",
+    "A look at the everyday challenge of collective financial coordination and the thinking behind Akiba, Globe Technologies' flagship software intellectual property.",
 
   sections: [
     {
-      title: "Executive Summary",
+      id: "article-body",
       paragraphs: [
-        "Across Africa, people routinely come together to manage money collectively. They contribute toward weddings, funerals, graduations, travel, household needs, business ventures, assets and recurring community obligations. These arrangements are often built on strong social relationships and mutual trust, but the systems used to manage the money remain fragmented.",
-        "A typical group may use a messaging application for discussion, a bank account or mobile money service for transactions, spreadsheets or notebooks for records, and individual administrators to communicate balances and decisions. Each tool may perform its own function adequately, yet the overall system remains disconnected.",
-        "Our analysis finds that the central challenge is not simply the absence of financial technology. It is the absence of a unified environment designed around the social and financial reality of groups. Collective financial management requires coordination, communication, transparency and accountability to operate together.",
-        "The opportunity therefore extends beyond digitizing contributions. It is to rethink the group itself as a structured financial environment in which members can communicate, participate, understand financial activity and work toward a shared objective with greater confidence.",
+        "Across Africa, people come together every day to achieve things they may find difficult to accomplish individually. Families organise contributions for weddings, funerals and graduations. Friends pool resources for travel, investments and shared assets. Savings groups, professional associations, community organisations and informal networks bring people together around financial commitments and common objectives.",
+        "These groups are built on relationships, shared responsibility and a willingness to work towards something together. Yet the systems used to coordinate them often remain fragmented. A group may use a messaging application for discussion, mobile money or a bank account for transactions, a spreadsheet or notebook for records, and one or two administrators to keep everyone informed. Each tool serves a purpose, but the group itself has no single environment in which its members, conversations, financial records, decisions and progress come together.",
+        "Contributions may be announced in one place, sent through another, recorded somewhere else and reconciled later. A withdrawal may involve discussions among administrators, a separate transaction and another round of updates to members. As activity grows, keeping information accurate and consistent becomes more demanding. Members can be left unsure about what has been received, what has been spent, what remains available and what still needs to be done.",
+        "This is not simply a technology problem. It is a coordination problem. Collective financial management is different from personal finance because it involves multiple people with different responsibilities, expectations and levels of participation. A group needs more than a way to move money. It needs a way to organise its people, communicate, maintain records, make decisions and understand its shared financial position.",
+        "Trust is central to these relationships, but trust should not have to compensate for inadequate systems. When important information is difficult to access or depends heavily on one administrator, members must rely on messages, personal records and individual memory. Even when everyone acts in good faith, incomplete information can create uncertainty and misunderstandings.",
+        "A more transparent environment can give members a shared understanding of the group's activities while preserving appropriate roles and permissions. Transparency does not mean giving everyone unrestricted authority. It means making relevant information easier to access, understand and account for, so that administrators can carry out their responsibilities and members can participate with greater confidence.",
+        "Community groups also differ in their objectives and structures. Some exist for a single event and conclude once the objective is achieved. Others operate for years, collecting recurring contributions or coordinating long-term commitments. Some are organised around family responsibilities, while others bring together friends, colleagues, business partners or members of a wider community. A useful system must accommodate these differences without losing the common foundation: people, roles, communication, financial records, decisions and a shared purpose.",
+        "Mobile money has transformed how many Africans send and receive money. But moving money and managing money together are different challenges. A successful transaction does not, by itself, give a group organised records, shared visibility, a place to discuss decisions or a consistent way to coordinate its activities. There is an opportunity to build technology around the social and organisational structures in which financial activity already takes place.",
+        "It is within this opportunity that **Akiba**, the flagship software intellectual property of **Globe Technologies**, is being developed.",
+        "Akiba is a collaborative group management and financial coordination platform. It is designed to bring group administration, membership, communication and financial activity into one organised environment. Rather than treating every contribution, conversation or decision as an isolated event, Akiba is built around the group as the place where these activities connect.",
+        "The idea is straightforward: people should not have to assemble their group's operating environment from unrelated applications and manually keep those tools in sync. A group should have a shared digital space where its members belong, where conversations have context, where financial records can be followed and where progress towards a common objective is easier to understand. Administrators need clear tools for coordinating responsibilities, while members need appropriate visibility into the activities they are part of.",
+        "Akiba's direction is informed by the realities of groups that organise themselves around shared financial goals. It is being developed to support different group structures while maintaining a consistent foundation for membership, collaboration, communication and financial record keeping. The intention is not to replace the relationships that make collective action possible, but to give those relationships better digital infrastructure.",
+        "This also means recognising the distinction between coordinating financial activity and providing financial custody or payment execution. Akiba's focus is the organisation, visibility and accountability surrounding a group's financial activities. Any future transaction or funds-handling capabilities must be introduced through appropriate authorised infrastructure and safeguards; they should not be assumed simply because a group can manage its financial records on the platform.",
+        "We are beginning with the Kenyan market, with a wider African ambition. The opportunity is not limited to one type of group or one contribution model. It is about making the everyday work of organising people around shared objectives more structured, understandable and accessible.",
+        "Globe Technologies is building Akiba as a long-term software product and a central part of its intellectual property portfolio. We want to hear from people who organise or participate in community groups, organisations looking for better ways to coordinate collective activity, and potential technology partners and investors who see the value in building digital infrastructure around how people work together.",
+        "If you recognise the challenges described here, we invite you to explore Akiba and join the conversation. Your experience, questions and perspective can help inform the way this product develops."
       ],
     },
-
-    {
-      title: "The Collective Financial Reality",
-      paragraphs: [
-        "Collective financial activity is deeply embedded in social life across African societies. Families, friendship networks, professional associations, community organizations, informal savings groups and other forms of collective organization regularly pool resources for purposes that individuals may struggle to achieve alone.",
-        "The reasons for doing so vary considerably. A group may exist for a single event, such as a wedding or funeral, or for a longer-term objective such as purchasing an asset, establishing a business, paying rent, financing education or maintaining recurring contributions.",
-        "Despite this variety, these groups share a common requirement: members need to know what has been contributed, what is available, what has been spent or withdrawn, what remains to be achieved and what other members are doing.",
-        "This makes collective finance fundamentally different from individual personal finance. The financial relationship is not simply between a person and an account. It exists between multiple people who must coordinate around a common objective.",
-      ],
-    },
-
-    {
-      title: "The Fragmented System",
-      paragraphs: [
-        "Most existing digital tools were not designed around the complete lifecycle of a community financial group. Messaging platforms are optimized for communication. Banks and mobile money services are optimized for transactions. Spreadsheets are optimized for record keeping. None of these systems, individually, provides the complete social and financial environment required by a group.",
-        "The result is fragmentation. A contribution may be sent through one system, announced in another, recorded somewhere else and later reconciled manually. A withdrawal may require a conversation among administrators, followed by a transaction and a separate update to the wider group.",
-        "As the number of members and transactions increases, the cost of maintaining consistency also increases. Information becomes distributed across conversations, receipts, personal records and individual memory.",
-        "The problem is therefore not merely inconvenience. Fragmentation creates uncertainty. Members may know that money exists without knowing its exact status, know that a contribution was announced without knowing whether it was received, or hear that a financial decision was made without having access to the information behind it.",
-      ],
-    },
-
-    {
-      title: "Trust Requires Visibility",
-      paragraphs: [
-        "Trust is central to collective financial activity, but trust does not eliminate the need for transparency. In fact, the larger and more diverse a group becomes, the more important reliable visibility becomes.",
-        "When financial information is difficult to access or depends heavily on one administrator, members are forced to trust both the people managing the money and the information being communicated to them. This creates an avoidable concentration of knowledge.",
-        "A transparent group system changes this relationship. Members do not have to repeatedly ask for balances, contribution records or updates because the relevant information is available within the environment in which the group operates.",
-        "Transparency should not be understood as surveillance. Its purpose is to establish a shared understanding of the group's financial position and activity while preserving appropriate roles, permissions and responsibilities.",
-      ],
-    },
-
-    {
-      title: "The Group as a Financial Environment",
-      paragraphs: [
-        "Our analysis suggests that the group should be treated as the primary unit of collective financial technology rather than as a collection of individual users performing isolated transactions.",
-        "Within a properly structured group, financial activity, communication, membership and governance are connected. Members have identities and roles. Contributions belong to a shared objective. Withdrawals follow defined authority. Conversations provide context. Records provide accountability.",
-        "This approach changes the design question from 'How can people send money to one another?' to a more important question: 'How can people manage money together with clarity and confidence?'",
-        "The distinction matters because collective financial management is as much a coordination problem as it is a transaction problem.",
-      ],
-    },
-
-    {
-      title: "Different Groups, Different Objectives",
-      paragraphs: [
-        "African community groups cannot be reduced to a single financial model. Their objectives, structures, contribution patterns and levels of formality differ significantly.",
-        "An event group may exist for several months and terminate once its objective is completed. A recurring savings group may operate for years. A business group may combine contributions with investment and operational decisions. A family group may coordinate expenses across households or generations.",
-        "A useful digital system must therefore provide a common foundation without assuming that every group operates in the same way.",
-        "The common foundation is coordination: people, roles, contributions, financial records, decisions, communication and a clearly defined shared objective.",
-      ],
-    },
-
-    {
-      title: "The Human Cost of Poor Coordination",
-      paragraphs: [
-        "Financial coordination problems are rarely purely technical. They can affect relationships between people.",
-        "Unclear records can create suspicion. Delayed updates can create anxiety. Disagreements about whether money was received or spent can become personal conflicts. When financial information is controlled by a small number of people, other members may feel excluded even when there is no deliberate wrongdoing.",
-        "Better systems cannot eliminate every disagreement, but they can reduce the number of disagreements caused by incomplete or inaccessible information.",
-        "The broader principle is straightforward: when a system makes important information easier to understand and verify, it reduces unnecessary dependence on memory, interpretation and informal communication.",
-      ],
-    },
-
-    {
-      title: "The Opportunity for African Financial Technology",
-      paragraphs: [
-        "Africa's financial technology landscape has demonstrated that technology can adapt financial services to local realities rather than simply reproducing systems developed elsewhere. Mobile money is one of the clearest examples of this broader pattern.",
-        "The next opportunity is not necessarily another transaction mechanism. It may be the development of systems that understand the social structures within which financial activity already occurs.",
-        "Community groups represent one such structure. They sit at the intersection of finance, communication, trust, social relationships and collective decision-making.",
-        "Technology designed around that intersection could provide value that conventional financial products and general-purpose communication platforms cannot provide independently.",
-      ],
-    },
-
-    {
-      title: "Key Findings",
-      cards: [
-        {
-          title: "Fragmentation Is the Core Problem",
-          description:
-            "Collective financial activity is commonly distributed across communication, transaction and record-keeping tools that were not designed to operate as one system.",
-        },
-        {
-          title: "Transparency Strengthens Trust",
-          description:
-            "Clear access to contributions, balances and financial activity can reduce uncertainty and unnecessary dependence on individual administrators.",
-        },
-        {
-          title: "Groups Are the Primary Unit",
-          description:
-            "Collective finance is fundamentally about people coordinating around shared objectives, making the group a more meaningful unit than the individual transaction.",
-        },
-        {
-          title: "Coordination Is as Important as Transactions",
-          description:
-            "The most valuable systems may be those that connect financial activity with communication, roles, governance and shared objectives.",
-        },
-      ],
-    },
-
-    {
-      title: "Implications for Future Systems",
-      paragraphs: [
-        "Future collective financial platforms should be designed around the complete group experience rather than treating communication and financial activity as separate problems.",
-        "Such systems should make financial information understandable, establish clear roles and permissions, preserve reliable records and provide a shared space in which members can communicate about the objectives they are funding.",
-        "They should also recognize that different groups require different structures. Flexibility should exist within a consistent foundation rather than through entirely separate systems for every type of group.",
-        "Most importantly, technology should strengthen the group's ability to coordinate without unnecessarily replacing the human relationships that made the group possible in the first place.",
-      ],
-    },
-
     {
       title: "Conclusion",
       paragraphs: [
-        "Collective financial management is already a significant part of everyday life across Africa. The challenge is that the systems supporting it have largely evolved as disconnected tools rather than as environments designed for groups.",
-        "The opportunity is therefore larger than digitizing contributions or replacing paper records. It is to create technology that understands collective finance as a social, financial and organizational activity.",
-        "A successful system will not simply tell a group how much money it has. It will help its members understand where they stand, communicate about what they are doing, participate according to their roles and move together toward a shared objective.",
-        "The future of collective financial technology may ultimately depend less on creating new ways to move money and more on creating better ways for people to manage money together.",
-      ],
-    },
-
-    {
-      title: "Research Note",
-      paragraphs: [
-        "This publication presents an analytical examination of collective financial coordination and the technological systems commonly used to support it. It is intended to establish questions, identify patterns and frame opportunities for further research and development.",
-        "The analysis does not claim that all African communities operate in the same manner. Africa contains substantial differences in financial systems, cultures, economies, infrastructure and social organization. We are conducting further country-specific and field-based research to test and refine the observations presented here.",
+        "The future of collective financial management should not be limited to making contributions easier to send. It should also make groups easier to organise, financial activity easier to understand and shared objectives easier to pursue.",
+        "African communities already have the relationships, initiative and collective ambition. The opportunity is to give those efforts better digital infrastructure.",
+        "**Akiba is Globe Technologies' contribution to that future.** We are building it with the ambition of making collective financial coordination more organised, transparent and accessible, one group at a time."
       ],
     },
   ],
 
-  related: [
-    {
-      label: "Globe Research",
-      href: "/divisions/research",
-      description:
-        "Explore the division responsible for investigating ideas, problems and opportunities.",
-    },
-    {
-      label: "Research Publications",
-      href: "/ips/research/research-publications",
-      description:
-        "Explore research outputs, analyses and original insights produced through Globe Research.",
-    },
-    {
-      label: "Intellectual Property",
-      href: "/ips",
-      description:
-        "Explore Globe's wider intellectual property portfolio.",
-    },
-  ],
+  cta: {
+    label: "Explore Akiba",
+    href: "/ips/software/akiba",
+    description:
+      "Discover Globe Technologies' flagship software IP and learn more about the platform being built for collaborative group management and financial coordination.",
+  },
 };
