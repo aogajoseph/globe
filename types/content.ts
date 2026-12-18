@@ -16,6 +16,7 @@ export type RelatedLink = {
     title?: string;
     description?: string;
     paragraphs?: string[];
+    inlineLinks?: { text: string; href: string }[];
     items?: string[];
     cards?: PageCard[];
   };
