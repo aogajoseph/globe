@@ -30,7 +30,7 @@ export const digitalFinancialCoordinationContent: PageContent = {
       inlineLinks: [
         {
           text: "visit the Akiba platform",
-          href: "/ips/software/akiba",
+          href: "https://akiba-kappa.vercel.app",
         },
       ],
     },
@@ -46,7 +46,7 @@ export const digitalFinancialCoordinationContent: PageContent = {
 
   cta: {
     label: "Explore Akiba",
-    href: "https://akiba-kappa.vercel.app",
+    href: "/ips/software/akiba",
     description:
       "Discover Globe Technologies' flagship software IP and learn more about the platform being built for collaborative group management and financial coordination.",
   },
