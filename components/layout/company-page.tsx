@@ -165,17 +165,49 @@ function SectionHeader({
   );
 }
 
-function SectionParagraphs({ paragraphs }: { paragraphs: string[] }) {
+function SectionParagraphs({
+  paragraphs,
+  inlineLinks = [],
+}: {
+  paragraphs: string[];
+  inlineLinks?: { text: string; href: string }[];
+}) {
   return (
     <div className="max-w-3xl space-y-6">
-      {paragraphs.map((paragraph) => (
-        <p
-          key={paragraph}
-          className="text-body leading-[1.75] text-[rgb(var(--color-secondary))]"
-        >
-          {paragraph}
-        </p>
-      ))}
+      {paragraphs.map((paragraph) => {
+        const inlineLink = inlineLinks.find((link) => paragraph.includes(link.text));
+
+        if (!inlineLink) {
+          return (
+            <p
+              key={paragraph}
+              className="text-body leading-[1.75] text-[rgb(var(--color-secondary))]"
+            >
+              {paragraph}
+            </p>
+          );
+        }
+
+        const [before, after] = paragraph.split(inlineLink.text);
+
+        return (
+          <p
+            key={paragraph}
+            className="text-body leading-[1.75] text-[rgb(var(--color-secondary))]"
+          >
+            {before}
+            <a
+              href={inlineLink.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-[rgb(var(--color-primary))] underline decoration-[rgb(var(--color-primary))]/35 underline-offset-4 transition-colors hover:decoration-[rgb(var(--color-primary))]"
+            >
+              {inlineLink.text}
+            </a>
+            {after}
+          </p>
+        );
+      })}
     </div>
   );
 }
@@ -280,7 +312,10 @@ function renderSection(section: PageSection) {
         ) : null}
 
         {section.paragraphs ? (
-          <SectionParagraphs paragraphs={section.paragraphs} />
+          <SectionParagraphs
+            paragraphs={section.paragraphs}
+            inlineLinks={section.inlineLinks}
+          />
         ) : null}
 
         {section.items ? <SectionItems items={section.items} /> : null}
