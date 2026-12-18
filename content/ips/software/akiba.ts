@@ -89,6 +89,13 @@ export const akibaContent: PageContent = {
     },
   ],
 
+  cta: {
+    label: "Visit the Akiba Platform",
+    href: "https://akiba-kappa.vercel.app",
+    description:
+      "Explore Akiba directly and experience the platform being developed by Globe Technologies.",
+  },
+
   related: [
     {
       label: "Intellectual Property",
