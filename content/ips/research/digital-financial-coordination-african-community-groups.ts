@@ -25,7 +25,13 @@ export const digitalFinancialCoordinationContent: PageContent = {
         "This also means recognising the distinction between coordinating financial activity and providing financial custody or payment execution. Akiba's focus is the organisation, visibility and accountability surrounding a group's financial activities. Any future transaction or funds-handling capabilities must be introduced through appropriate authorised infrastructure and safeguards; they should not be assumed simply because a group can manage its financial records on the platform.",
         "We are beginning with the Kenyan market, with a wider African ambition. The opportunity is not limited to one type of group or one contribution model. It is about making the everyday work of organising people around shared objectives more structured, understandable and accessible.",
         "Globe Technologies is building Akiba as a long-term software product and a central part of its intellectual property portfolio. We want to hear from people who organise or participate in community groups, organisations looking for better ways to coordinate collective activity, and potential technology partners and investors who see the value in building digital infrastructure around how people work together.",
-        "If you recognise the challenges described here, we invite you to explore Akiba and join the conversation. Your experience, questions and perspective can help inform the way this product develops."
+        "If you recognise the challenges described here, we invite you to explore Akiba and join the conversation. Your experience, questions and perspective can help inform the way this product develops. You can also visit the Akiba platform directly."
+      ],
+      inlineLinks: [
+        {
+          text: "visit the Akiba platform",
+          href: "/ips/software/akiba",
+        },
       ],
     },
     {
