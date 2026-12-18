@@ -242,7 +242,7 @@ function MobileNavigationItems({
             {hasChildren && isOpen && (
               <div
                 id={submenuId}
-                className="ml-5 border-l border-[rgb(var(--color-border))]"
+                className="ml-5"
               >
                 <MobileNavigationItems
                   items={item.children!}
@@ -469,7 +469,7 @@ function MobileAccordion({
   const sectionId = `mobile-group-${group.label.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
 
   return (
-    <section className="overflow-hidden rounded-2xl border border-[rgb(var(--color-border))] bg-[rgb(var(--color-surface))]">
+    <section className="rounded-2xl border border-[rgb(var(--color-border))] bg-[rgb(var(--color-surface))]">
       <button
         type="button"
         onClick={onToggle}
@@ -803,7 +803,7 @@ export function Header() {
         </div>
 
         <nav
-          className="flex flex-1 flex-col gap-4 overflow-y-auto"
+          className="flex min-h-0 flex-1 flex-col gap-4 overflow-y-auto"
           aria-label="Mobile primary"
         >
           <Link
