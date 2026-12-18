@@ -1,7 +1,7 @@
 import type { PageContent } from "../../../types/content";
 
 export const digitalFinancialCoordinationContent: PageContent = {
-  eyebrow: "Globe Technologies · Flagship Software IP",
+  eyebrow: "Research Publication",
   title: "Akiba: Building Better Ways for African Groups to Manage Money Together",
   intro:
     "A look at the everyday challenge of collective financial coordination and the thinking behind Akiba, Globe Technologies' flagship software intellectual property.",
