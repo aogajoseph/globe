@@ -13,7 +13,7 @@ export type RelatedLink = {
   export type PageContentSection = {
     type?: "content";
     id?: string;
-    title: string;
+    title?: string;
     description?: string;
     paragraphs?: string[];
     items?: string[];
