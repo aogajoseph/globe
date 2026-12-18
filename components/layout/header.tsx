@@ -477,7 +477,8 @@ function MobileAccordion({
         aria-controls={sectionId}
         className={cn(
           mobileTopLevelNavClass(isGroupActive || isOpen),
-          "flex items-center justify-between gap-3 rounded-none border-0 text-left",
+          "flex items-center justify-between gap-3 border-0 text-left",
+          isOpen ? "rounded-t-2xl rounded-b-none" : "rounded-2xl",
         )}
       >
         <span>{group.label}</span>
